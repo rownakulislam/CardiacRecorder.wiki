@@ -6,5 +6,5 @@
 
 # [Story-board sequence](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_Sequence)
 
-# [UML diagram]()
+# [UML diagram](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/UML-diagram)
 
