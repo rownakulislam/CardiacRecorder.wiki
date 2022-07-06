@@ -4,7 +4,7 @@
 
 # [User Interface Mockup](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/User-Interface-Mockup)
 
-# [Story-board sequence]()
+# [Story-board sequence](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_Sequence)
 
-# [UML diagram] ()
+# [UML diagram]()
 
