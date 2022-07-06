@@ -4,5 +4,6 @@ Predesigned mock diagram.
 ![homepage](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/blob/shuvoo/project_images/Home.png)
 ![Addscreen](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/blob/shuvoo/project_images/Addscreen.png)
 ![Editscreen](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/blob/shuvoo/project_images/Edit.png)
+![Description](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/blob/shuvoo/project_images/Description.png)
 
 
