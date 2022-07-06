@@ -1,0 +1,1 @@
+Predesigned mock diagram.
