@@ -8,12 +8,12 @@
 
 ### [ Project Problem Description](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Project-Problem-Description)
 
+### [Work Distribuition](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Work-Distribution)
+
 ### [ User Interface Mockup](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/User-Interface-Mockup)
 
 ### [ Story-board sequence](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_Sequence)
 
 ### [ UML diagram](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/UML-diagram)
-
-### [Work Distribuition](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Work-Distribution)
 
 # Project Part 2 Deliverables 
