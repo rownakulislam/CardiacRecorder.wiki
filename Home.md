@@ -19,3 +19,5 @@
 # Project Part 2 Deliverables 
 
 * ### [ Work Distribution](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Work-Distribution-Part2)
+
+* ### [ Project Backlog](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Project-Backlog)
