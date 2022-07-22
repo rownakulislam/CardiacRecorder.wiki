@@ -14,3 +14,6 @@
 
 ### [ UML diagram](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/UML-diagram)
 
+# Project Part 2 Deliverables 
+
+### [Work Distribuition](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Work-Distribution)
