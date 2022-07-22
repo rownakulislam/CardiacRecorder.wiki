@@ -2,10 +2,11 @@
 * [ Tarek Hossain Shuvo - 1807050](https://github.com/Shuvoo2) 
 * [ Rownak Ul Islam - 1807044](https://github.com/rownakulislam)
 
-# [Project Problem Description] (https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Project-Problem-Description)
-# [User Interface Mockup](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/User-Interface-Mockup)
+# [ Project Problem Description](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Project-Problem-Description)
 
-# [Story-board sequence](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_Sequence)
+# [ User Interface Mockup](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/User-Interface-Mockup)
 
-# [UML diagram](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/UML-diagram)
+# [ Story-board sequence](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_Sequence)
+
+# [ UML diagram](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/UML-diagram)
 
