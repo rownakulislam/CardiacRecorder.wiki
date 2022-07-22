@@ -20,4 +20,4 @@
 
 * ### [ Work Distribution](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Work-Distribution-Part2)
 
-* ### [ Project Backlog](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Project-Backlog)
+* ### [ Project Backlog](https://github.com/orgs/SoftwareEngineeringLabProject/projects/4)
