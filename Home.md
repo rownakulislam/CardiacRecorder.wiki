@@ -21,3 +21,5 @@
 * ### [ Work Distribution](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Work-Distribution-Part2)
 
 * ### [ Project Backlog](https://github.com/orgs/SoftwareEngineeringLabProject/projects/4)
+
+* ### [Story-board sequenceNew](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Storyboard_SequenceNew)
