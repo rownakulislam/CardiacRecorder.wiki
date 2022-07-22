@@ -1,4 +1,3 @@
-# Part 1
 ## Rownak
 * ### Contributed to the app
 * ### Worked on the UML diagram
