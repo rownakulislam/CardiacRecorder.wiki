@@ -1,1 +1,1 @@
-![](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/blob/shuvoo/Storyboardsequence2/storyboardsequence2.jpeg)
+![](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/blob/shuvoo/Storyboardsequence2/Storyboardsequence3.jpg)
