@@ -1,1 +1,1 @@
-![](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/blob/rownak/UML%20diagram/uml-page0001.jpg)
+![](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/blob/shuvoo/UML%20diagram/uml4.jpeg)
