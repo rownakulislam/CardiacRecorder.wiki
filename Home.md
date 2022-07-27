@@ -1,4 +1,4 @@
-### Welcome to the wiki!!!
+# Welcome to the Cardiac Recorder!!!
 
 ### [ Project Problem Description](https://github.com/SoftwareEngineeringLabProject/CardiacRecorder/wiki/Project-Problem-Description)
 
